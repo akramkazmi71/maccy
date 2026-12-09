@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager / build artifacts
+.build/
+.swiftpm/
+Package.resolved
+
+# Built app bundle
+Maccy.app/
+*.app/
